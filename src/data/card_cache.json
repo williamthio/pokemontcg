@@ -5513,5 +5513,17 @@
   "DLR/5": "DLR/5",
   "jp/M6/5": "DLR/5",
   "jp/SV5K/36": "TEF/88",
-  "TEF/88": "TEF/88"
+  "TEF/88": "TEF/88",
+  "DLR/25": "DLR/25",
+  "jp/M6/17": "DLR/25",
+  "SSP/196": "SSP/24",
+  "SSP/24": "SSP/24",
+  "jp/SV8/13": "SSP/24",
+  "jp/SV8/108": "SSP/24",
+  "jp/MC/121": "SSP/24",
+  "jp/SV11B/19": "BLK/16",
+  "jp/SV11B/104": "BLK/16",
+  "BLK/100": "BLK/16",
+  "BLK/16": "BLK/16",
+  "jp/MC/124": "BLK/16"
 }
